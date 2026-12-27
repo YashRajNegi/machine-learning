@@ -1,0 +1,8 @@
+Name,Age,Salary,Experience,Annual_Salary,Is_Senior,City_ Delhi ,City_DEHRADUN,City_Dehradun,City_Unknown,City_delhi,City_mumbai,City_pune
+Rahul,21.0,25000.0,1.0,300000.0,0,1,0,0,0,0,0,0
+Aman,22.0,35000.0,2.0,420000.0,0,0,0,0,0,0,1,0
+Priya,25.0,70000.0,3.0,840000.0,0,0,1,0,0,0,0,0
+Neha,25.0,65000.0,5.0,780000.0,1,0,0,0,0,0,0,1
+Karan,25.0,75000.0,6.0,900000.0,1,0,0,0,1,0,0,0
+Anjali,27.0,85000.0,4.0,1020000.0,0,0,0,1,0,0,0,0
+Vikas,28.0,95000.0,8.0,1140000.0,1,0,0,0,0,1,0,0

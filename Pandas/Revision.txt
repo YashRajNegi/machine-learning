@@ -1,0 +1,64 @@
+============================================================
+              Complete Pandas Revision Cheat Sheet
+============================================================
+
+1. Loading & Saving Data
+------------------------------------------------------------
+Operation                 Pandas Code
+Read CSV                  pd.read_csv()
+Save CSV                  df.to_csv()
+
+2. Exploratory Data Analysis (EDA)
+------------------------------------------------------------
+Operation                 Pandas Code
+First five rows           df.head()
+Dataset dimensions        df.shape
+Dataset information       df.info()
+Statistical summary       df.describe()
+Data types                df.dtypes
+Unique values             df.nunique()
+Frequency count           df.value_counts()
+
+3. Selection, Filtering & Sorting
+------------------------------------------------------------
+Operation                 Pandas Code
+Label-based selection     df.loc[]
+Position-based selection  df.iloc[]
+Filtering                 df[condition]
+Sorting                   df.sort_values()
+
+4. Missing Values
+------------------------------------------------------------
+Operation                 Pandas Code
+Missing values            df.isnull().sum()
+Remove missing values     df.dropna()
+Replace missing values    df.fillna()
+
+5. Duplicates & Index
+------------------------------------------------------------
+Operation                 Pandas Code
+Find duplicates           df.duplicated()
+Remove duplicates         df.drop_duplicates()
+Reset index               df.reset_index()
+
+6. Data Types
+------------------------------------------------------------
+Operation                 Pandas Code
+Convert data type         df.astype()
+Convert numbers           pd.to_numeric()
+Convert dates             pd.to_datetime()
+
+7. Grouping & Combining Data
+------------------------------------------------------------
+Operation                 Pandas Code
+Grouping                  df.groupby()
+Aggregation               df.agg()
+Merge datasets            pd.merge()
+Concatenate datasets      pd.concat()
+
+8. Feature Engineering & Transformation
+------------------------------------------------------------
+Operation                 Pandas Code
+Custom functions          df.apply()
+Map values                df.map()
+One-hot encoding          pd.get_dummies()
