@@ -30,3 +30,10 @@ For algorithms that depend on distance, salary could dominate age simply because
     Often scales to 0–1
     MinMaxScaler
 
+Normalization (MinMaxScaler)
+- Problem: Features have different numerical scales.
+- Solution: Transform features into a common range, usually 0–1.
+- Purpose: Improve distance calculations and model optimization.
+- Limitation: Sensitive to outliers.
+- Rule: Fit only on training data and transform both training and testing data.
+
