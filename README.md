@@ -39,11 +39,23 @@ machine-learning/
 │   ├── 02seaborn.ipynb
 │   ├── emp.csv
 │   └── salary_chart.png
-└── Student Placement Prediction/
-    ├── placement.ipynb
-    ├── placement.csv
-    ├── model.pkl
-    ├── scaler.pkl
+├── Student Placement Prediction/
+│   ├── placement.ipynb
+│   ├── placement.csv
+│   ├── model.pkl
+│   ├── scaler.pkl
+│   └── README.md
+└── machine-learning/
+    ├── 01_data_preprocessing/
+    │   ├── 01_working_with_csv.ipynb ... 16_missing_indicator.ipynb
+    │   ├── pipeline.ipynb
+    │   ├── feature_engineering.md
+    │   ├── titanic_report.html
+    │   ├── datasets/
+    │   └── models/
+    ├── 02_feature_engineering/
+    │   ├── 01_knn_imputer.ipynb
+    │   └── datasets/
     └── README.md
 ```
 
@@ -117,6 +129,13 @@ A supervised **binary classification** project that predicts whether a student w
 | Test Accuracy (10 samples) | **80.0%** |
 | Sample Prediction (`cgpa=7.5`, `iq=120`) | **Placed** (`98.59%` Placed / `1.41%` Not Placed) |
 
+### 5. [Data Preprocessing & Feature Engineering (`machine-learning/`)](machine-learning/)
+
+Structured notebooks for data ingestion, automated EDA, scaling, encoding, distribution transforms, missing data, scikit-learn pipelines, and feature engineering. See [machine-learning/README.md](machine-learning/README.md) for the full table and dataset mapping.
+
+- **[01_data_preprocessing/](machine-learning/01_data_preprocessing/)** — 16 numbered notebooks (`01_working_with_csv.ipynb` through `16_missing_indicator.ipynb`), [pipeline.ipynb](machine-learning/01_data_preprocessing/pipeline.ipynb), [feature_engineering.md](machine-learning/01_data_preprocessing/feature_engineering.md), [titanic_report.html](machine-learning/01_data_preprocessing/titanic_report.html), plus organized `datasets/` and `models/` folders.
+- **[02_feature_engineering/](machine-learning/02_feature_engineering/)** — [01_knn_imputer.ipynb](machine-learning/02_feature_engineering/01_knn_imputer.ipynb) (placeholder) and a dedicated `datasets/` folder.
+
 ---
 
 ## Setup & Installation
@@ -141,8 +160,8 @@ A supervised **binary classification** project that predicts whether a student w
    # Core packages pinned in Pandas/requirements.txt
    pip install -r Pandas/requirements.txt
 
-   # Additional packages used in NumPy, Data_Visualization, and Placement notebooks
-   pip install matplotlib scikit-learn mlxtend jupyter
+   # Additional packages used in NumPy, Data_Visualization, Placement, and Preprocessing notebooks
+   pip install matplotlib scikit-learn scipy mlxtend requests beautifulsoup4 sqlalchemy jupyter
    ```
 
 ---
